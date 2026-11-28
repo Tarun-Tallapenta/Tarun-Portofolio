@@ -1,0 +1,810 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: "Poppins", sans-serif;
+
+    text-decoration: none;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+
+/* Body */
+body {
+    background-color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 3rem;
+
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+
+    color: white;
+
+    padding: 0.5rem 1.5rem;
+    border-radius: 3rem;
+
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    color: white;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+
+    text-wrap: nowrap;
+
+    transition: 0.3s ease-in-out;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    gap: 2rem;
+}
+
+li a {
+    position: relative;
+
+    color: white;
+
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* Navigation Hover Effect */
+li a::before {
+    position: absolute;
+
+    content: "";
+
+    width: 0;
+    left: 0;
+
+    height: 3px;
+    top: 25px;
+
+    border-radius: 1rem;
+
+    transition: 0.3s ease-in-out;
+
+    background: linear-gradient(
+        to right,
+        rgb(0, 157, 255),
+        rgb(255, 0, 255)
+    );
+}
+
+li a:hover::before {
+    width: 100%;
+}
+
+/* Visit Github Button */
+.visit-btn {
+    padding: 0.8rem 1.5rem;
+
+    border-radius: 3rem;
+    border: none;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    color: white;
+
+    cursor: pointer;
+    text-wrap: nowrap;
+
+    transition: 0.3s ease-in-out;
+
+    background: linear-gradient(
+        to right,
+        rgb(0, 157, 255),
+        rgb(255, 0, 255)
+    );
+}
+
+/* Visit linkdin Button */
+.visit-btn {
+    padding: 0.8rem 1.5rem;
+
+    border-radius: 3rem;
+    border: none;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    color: white;
+
+    cursor: pointer;
+    text-wrap: nowrap;
+
+    transition: 0.3s ease-in-out;
+
+    background: linear-gradient(
+        to right,
+        rgb(0, 157, 255),
+        rgb(255, 0, 255)
+    );
+}
+
+/* Visit leetcode Button */
+.visit-btn {
+    padding: 0.8rem 1.5rem;
+
+    border-radius: 3rem;
+    border: none;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    color: white;
+
+    cursor: pointer;
+    text-wrap: nowrap;
+
+    transition: 0.3s ease-in-out;
+
+    background: linear-gradient(
+        to right,
+        rgb(0, 157, 255),
+        rgb(255, 0, 255)
+    );
+}
+
+/* Button Hover */
+.visit-btn:hover {
+    background: linear-gradient(
+        to right,
+        rgb(255, 0, 255),
+        rgb(0, 157, 255)
+    );
+
+    transform: scale(1.03);
+}
+
+/* Page Sections */
+section {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    header {
+        gap: 1rem;
+        padding: 0.7rem 1rem;
+    }
+
+    .nav-links {
+        gap: 0.8rem;
+    }
+
+    li a {
+        font-size: 0.7rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .visit-btn {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.7rem;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    header {
+        gap: 0.7rem;
+    }
+
+    .nav-links {
+        gap: 0.5rem;
+    }
+
+    li a {
+        font-size: 0.6rem;
+    }
+
+    .visit-btn {
+        font-size: 0.6rem;
+        padding: 0.5rem;
+    }
+
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    min-height: 100vh;
+    padding: 7rem 10% 5rem;
+    background-color: white;
+}
+
+/* Heading */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.about-heading p {
+    font-size: 1rem;
+    color: gray;
+}
+
+.about-heading h1 {
+    font-size: 2.8rem;
+    color: black;
+    font-weight: 700;
+}
+
+/* Main Container */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+/* About Content */
+
+.about-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: black;
+}
+
+.about-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/* Details Grid */
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+/* Detail Boxes */
+
+.detail-box {
+    border: 1.5px solid #333;
+    border-radius: 1.5rem;
+    padding: 2rem 1rem;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.detail-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.detail-box i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #b34ec9;
+}
+
+.detail-box h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.detail-box p {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.detail-box span {
+    font-size: 0.8rem;
+    color: gray;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about {
+        padding: 6rem 5% 3rem;
+    }
+
+    .about-heading h1 {
+      .hero-btn:hover {
+    background-color: black;
+    color: white;
+}  font-size: 2.2rem;
+    }
+
+    .about-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+    }
+
+    .detail-box {
+        padding: 1.5rem 0.5rem;
+    }
+
+
+}
+
+/* ============================= */
+/* ABOUT / HOME SECTION */
+/* ============================= */
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8rem;
+
+    padding: 7rem 8% 3rem;
+
+    background-color: white;
+}
+
+/* PROFILE IMAGE */
+
+.hero-img img {
+    width: 350px;
+    height: 350px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+/* PERSONAL DETAILS */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    text-align: center;
+}
+
+/* INTRO */
+
+.intro {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: black;
+
+    margin-bottom: 0.5rem;
+}
+
+/* NAME */
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+
+    color: black;
+
+    margin-bottom: 0.5rem;
+}
+
+/* PROFESSION */
+
+.hero-content h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+
+    background: linear-gradient(
+        to right,
+        rgb(255, 0, 255),
+        rgb(0, 157, 255)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* SUBTITLE */
+
+.subtitle {
+    font-size: 1.5rem;
+   background: linear-gradient(
+        to right,
+        rgb(255, 0, 255),
+        rgb(0, 157, 255)
+    );
+     background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    margin-top: 0.4rem;
+}
+
+/* BUTTON CONTAINER */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+
+    margin-top: 1.5rem;
+}
+
+/* BUTTONS */
+
+.hero-btn {
+    padding: 0.6rem 1.3rem;
+
+    border: 2px solid #333;
+    border-radius: 3rem;
+
+    color: black;
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    transition: 0.3s ease-in-out;
+}
+
+
+
+/* SOCIAL ICONS */
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+
+    gap: 1.5rem;
+
+    margin-top: 1.5rem;
+}
+
+.social-icons a {
+    color: black;
+    font-size: 1.8rem;
+
+    transition: 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    color: #b34ec9;
+    transform: scale(1.2);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 3rem;
+    }
+
+    .hero-img img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .hero {
+        flex-direction: column;
+        gap: 2rem;
+
+        padding-top: 10rem;
+    }
+
+    .hero-img img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.2rem;
+    }
+}
+
+
+/* ================================= */
+/* EDUCATION SECTION */
+/* ================================= */
+
+.education-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 8% 60px;
+
+    display: block;
+
+    background-color: white;
+}
+
+/* EDUCATION HEADING */
+
+.education-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: black;
+}
+
+/* MAIN CONTAINER */
+
+.education-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1.15fr;
+
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+
+    align-items: stretch;
+}
+
+/* LEFT SIDE */
+
+.education-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* COMMON CARD DESIGN */
+
+.education-card {
+    border: 1.5px solid #aaa;
+    border-radius: 20px;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 12px;
+
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+/* CARD HOVER */
+
+.education-card {
+    transition: 0.3s ease-in-out;
+}
+
+.education-card:hover {
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Change headings and paragraph text to white */
+
+.education-card:hover h2,
+.education-card:hover p,
+.education-card:hover .btech-card h1 {
+    color: white;
+}
+
+/* Keep percentage highlights */
+
+.education-card:hover h3 {
+    color: #32b981;
+}
+
+.education-card:hover hr {
+    border-color: #777;
+}
+
+/* CARD LABEL */
+
+.card-label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.ssc-label {
+    color: #3982cf;
+}
+
+.inter-label {
+    color: #a66bd1;
+}
+
+.current-label {
+    color: #32b981;
+}
+
+/* CARD HEADINGS */
+
+.education-card h2 {
+    font-size: 1.3rem;
+    color: black;
+}
+
+/* PERCENTAGE */
+
+.education-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #3982cf;
+}
+
+/* CARD PARAGRAPHS */
+
+.education-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* INTERMEDIATE */
+
+.inter-card h3 {
+    color: #a66bd1;
+}
+
+/* BTECH CARD */
+
+.btech-card {
+    border: 2px solid #a47ce0;
+
+    padding: 30px;
+
+    gap: 15px;
+}
+
+/* GRADUATION ICON */
+
+.graduation-icon {
+    font-size: 2.5rem;
+    color: #a47ce0;
+}
+
+/* BTECH COURSE NAME */
+
+.btech-card h1 {
+    font-size: 2rem;
+    color: #a47ce0;
+    line-height: 1.4;
+    border:#555
+}
+
+/* BTECH PERCENTAGE */
+
+.btech-card h3 {
+    color: #32b981;
+    font-size: 2.2rem;
+}
+
+/* BTECH DIVIDER */
+
+.btech-card hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+    width: 100%;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .btech-card {
+        min-height: 400px;
+    }
+
+    .education-heading {
+        font-size: 2rem;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .education-section {
+        padding: 100px 5% 40px;
+    }
+
+    .education-card {
+        padding: 20px;
+    }
+
+    .btech-card h1 {
+        font-size: 1.6rem;
+    }
+
+}
+/* DOWNLOAD CV BUTTON HOVER EFFECT */
+
+.hero-btn {
+    background-color: white;
+    color: black;
+    transition: 0.3s ease-in-out;
+}
+
+.hero-buttons .hero-btn:hover {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+/* EDUCATION CARD HOVER EFFECT */
+
+.education-card {
+    transition: 0.3s ease-in-out;
+}
+
+.education-card:hover {
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+}
+
+
+
