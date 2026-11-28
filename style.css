@@ -14,7 +14,7 @@
 
 /* Body */
 body {
-    background-color: white;
+    background-color: #F6F2FA;
     min-height: 100vh;
 }
 
@@ -248,7 +248,7 @@ section {
 .about {
     min-height: 100vh;
     padding: 7rem 10% 5rem;
-    background-color: white;
+    background-color: #DFCEF0;
 }
 
 /* Heading */
@@ -390,7 +390,7 @@ section {
 
     padding: 7rem 8% 3rem;
 
-    background-color: white;
+    background-color: #F6F2FA;
 }
 
 /* PROFILE IMAGE */
@@ -569,7 +569,7 @@ section {
 
     display: block;
 
-    background-color: white;
+    background-color: #F6F2FA;
 }
 
 /* EDUCATION HEADING */
@@ -807,4 +807,397 @@ section {
 }
 
 
+/* ================================= */
+/* SKILLS SECTION */
+/* ================================= */
 
+.skills-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 8% 60px;
+    display: block;
+    background-color: #F6F2FA;
+}
+
+/* MAIN HEADING */
+
+.skills-heading {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: black;
+    -webkit-text-stroke: 1px black;
+}
+
+/* SKILLS GRID */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* SKILL CARDS */
+
+.skill-card {
+    border: 2.5px solid #A47CE0;
+    border-radius: 20px;
+    padding: 30px 20px;
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    gap: 18px;
+    background: white;
+
+    transition: 0.3s ease-in-out;
+}
+
+/* SAME HOVER EFFECT AS EDUCATION */
+
+.skill-card:hover {
+    background-color: black;
+    color: white;
+    transform: translateY(-5px);
+    border-color: #32B981;
+    box-shadow: 0 8px 20px rgba(50, 185, 129, 0.2);
+}
+
+/* MAIN CARD ICON */
+
+.skill-icon {
+    font-size: 2.5rem;
+    color: #A47CE0;
+    transition: 0.3s ease-in-out;
+}
+
+.skill-card:hover .skill-icon {
+    color: #32B981;
+    transform: scale(1.15);
+}
+
+
+
+/* CATEGORY HEADINGS */
+
+.skill-card h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover h2 {
+    color: white;
+}
+
+.skill-card:hover h2 {
+    color: white;
+    -webkit-text-stroke: 0;
+}
+
+/* TECHNOLOGY LIST */
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* THREE DIFFERENT COLORS */
+
+.skill-list span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 9px 13px;
+
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    transition: 0.3s ease-in-out;
+}
+
+/* PURPLE */
+
+.skill-list .purple {
+    color: #A47CE0;
+    border-color: #A47CE0;
+}
+
+/* GREEN */
+
+.skill-list .green {
+    color: #32B981;
+    border-color: #32B981;
+}
+
+/* DARK */
+
+.skill-list .dark {
+    color: #333333;
+    border-color: #333333;
+}
+
+/* TECHNOLOGY ICONS */
+
+.skill-list span i {
+    font-size: 1.1rem;
+}
+
+/* JAVA PRIMARY LABEL */
+
+.primary-skill small {
+    font-size: 0.7rem;
+    color: #32B981;
+    font-weight: 700;
+}
+
+/* HOVER TECHNOLOGY EFFECT */
+
+.skill-card:hover .skill-list span {
+    color: white;
+    border-color: white;
+    transform: scale(1.04);
+}
+
+.skill-card:hover .skill-list span i {
+    color: #32B981;
+}
+
+.skill-card:hover .primary-skill small {
+    color: #32B981;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .skills-section {
+        padding: 100px 5% 40px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-heading {
+        font-size: 1.9rem;
+    }
+
+    .skill-card {
+        min-height: 200px;
+        padding: 25px 15px;
+    }
+}
+
+
+/* ================================= */
+/* PROJECTS SECTION */
+/* ================================= */
+
+.projects-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 8% 60px;
+    display: block;
+    background-color: #F6F2FA;
+}
+
+/* MAIN HEADING */
+
+.projects-heading {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 45px;
+}
+
+/* PROJECT GRID */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+    border: 2.5px solid #A47CE0;
+    border-radius: 25px;
+    padding: 20px;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+
+    transition: 0.3s ease-in-out;
+}
+
+/* ALTERNATE BORDER COLORS */
+
+.project-card:nth-child(even) {
+    border-color: #32B981;
+}
+
+/* CARD HOVER ANIMATION */
+
+.project-card:hover {
+    background-color: #171717;
+    color: white;
+    transform: translateY(-5px);
+    border-color: #32B981;
+    box-shadow: 0 8px 20px rgba(50, 185, 129, 0.2);
+}
+
+/* PROJECT IMAGE */
+
+.project-image {
+    width: 100%;
+    height: 175px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #F4F1FA;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease-in-out;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.06);
+}
+
+/* PROJECT TITLE */
+
+.project-card h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.project-card:hover h2 {
+    color: white;
+}
+
+/* PROJECT DESCRIPTION */
+
+.project-card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #555;
+    min-height: 100px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover p {
+    color: #ddd;
+}
+
+/* PROJECT BUTTONS */
+
+.project-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.project-buttons a,
+.project-status {
+    text-decoration: none;
+    border: 1.5px solid #A47CE0;
+    border-radius: 25px;
+    padding: 9px 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: black;
+    background: transparent;
+    transition: 0.3s ease-in-out;
+}
+
+/* BUTTON HOVER */
+
+.project-buttons a:hover {
+    background-color: #32B981;
+    color: white;
+    border-color: #32B981;
+    transform: translateY(-3px);
+}
+
+/* CARD HOVER BUTTON COLORS */
+
+.project-card:hover .project-buttons a {
+    color: white;
+    border-color: #32B981;
+}
+
+.project-card:hover .project-buttons a:hover {
+    background-color: #32B981;
+    color: white;
+}
+
+/* COMING SOON */
+
+.project-status {
+    color: #32B981;
+    border-color: #32B981;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-section {
+        padding: 100px 5% 40px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-heading {
+        font-size: 1.9rem;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+}
