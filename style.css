@@ -1409,7 +1409,7 @@ section {
 
 .footer-nav {
     display: flex;
-    justify-content: center;
+    justify-content: centre;
     align-items: center;
     gap: 35px;
 }
@@ -1561,3 +1561,88 @@ section {
     }
 }
 
+
+/* HAMBURGER MENU */
+#menu-icon {
+    display: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 600px) {
+
+    header {
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.8rem 1.2rem;
+        gap: 1rem;
+    }
+
+    #menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 15px;
+        background: rgba(0, 0, 0, 0.95);
+        border-radius: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .nav-links li a {
+        font-size: 0.9rem;
+    }
+
+    .nav-links li a::before {
+        display: none;
+    }
+}
+
+/* CONTACT SOCIAL LINKS */
+.contact-social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;              /* Space between icons */
+    margin-top: 20px;
+}
+
+.contact-social-links a {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #A47CE0;
+    font-size: 25px;        /* Increased icon size */
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-social-links a:hover {
+    color: #32B981;
+    transform: translateY(-5px);
+}
