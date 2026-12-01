@@ -1201,3 +1201,363 @@ section {
         padding: 18px;
     }
 }
+
+/* ================================= */
+/* CONTACT SECTION */
+/* ================================= */
+
+.contact-section {
+    min-height: 75vh;
+    width: 100%;
+    padding: 100px 8% 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #F6F2FA;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+
+/* SUBTITLE */
+
+.contact-subtitle {
+    color: #A47CE0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+/* HEADING */
+
+.contact-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 20px;
+}
+
+/* DESCRIPTION */
+
+.contact-description {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* EMAIL BOX */
+
+.contact-email-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 30px;
+
+    background: white;
+    border: 2px solid #A47CE0;
+    border-radius: 20px;
+
+    transition: 0.3s ease-in-out;
+}
+
+/* HOVER EFFECT */
+
+.contact-email-box:hover {
+    transform: translateY(-5px);
+    border-color: #32B981;
+    box-shadow: 0 8px 25px rgba(50, 185, 129, 0.15);
+}
+
+/* EMAIL ICON */
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #F0E8FA;
+
+    color: #A47CE0;
+    font-size: 1.8rem;
+}
+
+/* EMAIL DETAILS */
+
+.contact-info {
+    flex: 1;
+    text-align: left;
+}
+
+.contact-info h3 {
+    color: black;
+    font-size: 1.1rem;
+    margin-bottom: 7px;
+}
+
+.contact-info p {
+    color: #555;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+}
+
+/* EMAIL BUTTON */
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 22px;
+
+    border-radius: 30px;
+    background: linear-gradient(
+        to right,
+        #A47CE0,
+        #32B981
+    );
+
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition: 0.3s ease-in-out;
+    white-space: nowrap;
+}
+
+.contact-btn:hover {
+    background: black;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .contact-section {
+        padding: 100px 5% 60px;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+
+    .contact-email-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .contact-btn {
+        width: 100%;
+    }
+}
+.contact-phone {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+.contact-phone i {
+    color: #32B981;
+    margin-right: 5px;
+}
+
+.contact-phone a {
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.contact-phone a:hover {
+    color: black;
+}
+
+
+/* FOOTER SECTION */
+
+.site-footer {
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    padding: 20px;
+    background: #fff;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #a855f7;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #555;
+    margin: 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .contact-title {
+        font-size: 32px;
+    }
+
+    .email-box {
+        height: 70px;
+        padding: 0 18px;
+    }
+
+    .email-box i {
+        font-size: 25px;
+    }
+
+    .email-box input {
+        font-size: 18px;
+    }
+
+    .footer-nav {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+        font-size: 12px;
+    }
+}
+@media(max-width:1280px){
+    header{
+        padding:1rem 2rem;
+        gap:2rem
+    }
+    .about .about-container{
+        gap:3rem
+    }
+    .experience-info{
+        flex-direction: column;
+    }
+    .input-box input{
+        padding: 2rem 5rem;
+        font-size:2.5rem;
+    }
+    .input input::placeholder{
+        font-size: 2.5rem;
+    }
+    .input-box i{
+        font-size: 2.5rem;
+    }
+}
+@media(max-width:768px){
+    header{
+        gap: 1rem;
+        padding: 1rem 1rem;
+    }
+    header .logo{
+        font-size: 1rem;
+    }
+    header .visit-btn{
+        display: none;
+    }
+    .input-box input{
+        padding: 1rem 2rem;
+        font-size: 1.8rem;
+    }
+    .input-box input::placeholder {
+    font-size: 2.5rem;
+}
+    .input-box{
+        display: none;
+    }
+    .grid {
+    grid-template-columns: repeat(1, 1fr);
+}
+    .experience-info img{
+        width: 70vw;
+    }
+}
+@media(max-width:600px){
+    header #menu-icon{
+        display: block;
+    }
+    .nav-links{
+        position: absolute;
+        top: 100%;
+        margin-top: 1rem;
+        width: 100%;
+        padding: 1rem;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        background: rgba(0,0,0,0.9);
+        border-radius: 3rem;
+        display: none;
+    }
+    .nav-links li{
+        margin-top: 1.5rem;
+        padding: 1rem;
+    }
+    .nav-links.active{
+        display: block;
+    }
+    header{
+        padding: 1rem 5rem;
+        gap: 8rem;
+    }
+    header .logo{
+        font-size: 1.5rem;
+    }
+    .about-container img{
+        width: 80vw;
+    }
+    .input-box input{
+        padding: 0.5rem 3rem;
+        width: 80%;
+        font-size: 1.5rem;
+    }
+    .input-box input::placeholder{
+        font-size: 1.5rem;
+    }
+    footer ul{
+        gap: 1rem;
+    }
+}
+
